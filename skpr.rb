@@ -5,15 +5,15 @@
 class Skpr < Formula
   desc "CLI for the Skpr Hosting Platform"
   homepage "https://www.skpr.io"
-  version "1.10.2"
+  version "1.10.3"
 
   depends_on "docker" => :optional
   depends_on "rsync" => :optional
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/skpr/cli/releases/download/v1.10.2/skpr_1.10.2_macOS_amd64.tar.gz"
-      sha256 "eb858ce069132d31d8a4a72b0deb4506c3b9e3b7b8dc0f9b77ac9fddaae44409"
+      url "https://github.com/skpr/cli/releases/download/v1.10.3/skpr_1.10.3_macOS_amd64.tar.gz"
+      sha256 "15b46dac0bf3ba23df3b1908eec5873f34b1ca1fcd9ec9d5a7137935c6116e99"
 
       def install
         bin.install "skpr"
@@ -30,8 +30,8 @@ class Skpr < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/skpr/cli/releases/download/v1.10.2/skpr_1.10.2_macOS_arm64.tar.gz"
-      sha256 "f5cc4bbc26f69ba4507bd49df2bfa571027f71cc4a2b5a5b9aa16ddb7d8b83eb"
+      url "https://github.com/skpr/cli/releases/download/v1.10.3/skpr_1.10.3_macOS_arm64.tar.gz"
+      sha256 "5547c18d9d7891e602bb023b072bf3bd6500091673b1ebf287f78526491e88aa"
 
       def install
         bin.install "skpr"
@@ -51,8 +51,8 @@ class Skpr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/skpr/cli/releases/download/v1.10.2/skpr_1.10.2_linux_amd64.tar.gz"
-      sha256 "06426b95f50761310c815729b2ceab1e0ea4029a6bbcae6dc2a8fb2242f4bbb9"
+      url "https://github.com/skpr/cli/releases/download/v1.10.3/skpr_1.10.3_linux_amd64.tar.gz"
+      sha256 "c69163ff63db61b922d2ba2c7d6d79be627a9083f9899e61f1d0c1faf2b644b3"
       def install
         bin.install "skpr"
         bin.install "skpr-agent"
@@ -68,8 +68,8 @@ class Skpr < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/skpr/cli/releases/download/v1.10.2/skpr_1.10.2_linux_arm64.tar.gz"
-      sha256 "1cd38aa6bb7ad3ee222624f45095c6fc7284a7271df002bf4cd101e4eea4bd6e"
+      url "https://github.com/skpr/cli/releases/download/v1.10.3/skpr_1.10.3_linux_arm64.tar.gz"
+      sha256 "516eb637a48bc4c775c036014267467a84e1d26c2666227c6ca2d6c6ae4b0886"
       def install
         bin.install "skpr"
         bin.install "skpr-agent"
